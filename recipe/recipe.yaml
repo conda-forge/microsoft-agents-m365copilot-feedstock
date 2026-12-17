@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.12.0"
+  version: "1.13.0"
 
 package:
   name: microsoft-agents-m365copilot
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/m/microsoft-agents-m365copilot/microsoft_agents_m365copilot-${{ version }}.tar.gz
-    sha256: 3173d7cb81cbb8627d1082ffb6703f18cf74b1cf154912e691ef890b34326cb8
+    sha256: 103c481a7f102bee18c89b6425b1dfcdaf094a9c6256a26dd4e24ab92cd4f6cf
 
 build:
   number: 0
